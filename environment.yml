@@ -1,0 +1,20 @@
+name: archive
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    # Versions pinned to match the env the paper experiments were run on.
+    - torch==2.10.0
+    - transformers==4.57.6
+    - datasets==4.5.0
+    - vllm==0.19.1
+    - accelerate==1.6.0
+    - numpy
+    - scikit-learn
+    - matplotlib
+    - tqdm

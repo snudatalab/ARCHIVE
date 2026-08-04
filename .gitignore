@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pt
+*.ckpt
+*.log
+.ipynb_checkpoints/
+.DS_Store
+.env
+.venv/
+venv/
+archive/evaluations/
+archive/shelf_generations/
+experiments/logs/
+*.swp
