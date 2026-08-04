@@ -1,8 +1,5 @@
 # ARCHIVE: A Two-Stage Framework for Ambiguity Detection and Classification in Open-Domain Question Answering
 
-> **Anonymous code and data release for double-blind review.**
-> Author names, institutional paths, and credentials have been removed.
-
 
 This repository provides the official implementation, dataset, and reproduction
 scripts for **ARCHIVE**, a two-stage framework for ambiguity detection and
